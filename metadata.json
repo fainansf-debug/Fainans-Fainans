@@ -1,0 +1,6 @@
+{
+  "name": "ApexCart E-Commerce",
+  "description": "Modern e-commerce store with product search, filtering, multi-step checkout with Cash on Delivery, user account, order tracking, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
